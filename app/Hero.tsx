@@ -57,7 +57,7 @@ const Hero = () => {
             ZPD
           </div>
 
-          <div className="font-antipasto mb-6 text-center text-4xl font-[200] text-[var(--gray-700)] dark:text-[var(--gray-300)] sm:text-5xl md:text-6xl">
+          <div className="mb-6 text-center text-4xl font-light text-[var(--gray-700)] dark:text-[var(--gray-300)] sm:text-5xl md:text-6xl">
             <span className="tracking-wide">
               <span className="text-black dark:text-white">Personalised </span>
               <span className="font-[400] text-[var(--primary)]">Tutoring</span>

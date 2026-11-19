@@ -27,26 +27,9 @@ const b64 = (rel, mime) => {
   return `data:${mime};base64,${buf.toString("base64")}`;
 };
 
-const fontRegular = b64(
-  "public/antipasto/Antipasto_regular.otf",
-  "font/otf",
-);
-const fontBold = b64("public/antipasto/Antipasto_extrabold.otf", "font/otf");
 const logo = b64("public/brand/email-logo@2x.png", "image/png");
 
 const sharedCss = `
-  @font-face {
-    font-family: "Antipasto";
-    src: url("${fontRegular}") format("opentype");
-    font-weight: 400;
-    font-style: normal;
-  }
-  @font-face {
-    font-family: "Antipasto";
-    src: url("${fontBold}") format("opentype");
-    font-weight: 800;
-    font-style: normal;
-  }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
   body {
@@ -56,20 +39,9 @@ const sharedCss = `
     -webkit-font-smoothing: antialiased;
   }
   a { color: inherit; text-decoration: none; }
-  h1, h2, .brand {
-    font-family: Antipasto, "Helvetica Neue", Helvetica, Arial, sans-serif;
-  }
 `;
 
-const articleInner = `
-  <header class="top">
-    <a class="brand" href="${GUIDE_URL}">
-      <img src="${logo}" alt="" width="36" height="36" />
-      <span>ZPD Learning</span>
-    </a>
-    <p class="kicker">A parent page</p>
-  </header>
-
+const articleBody = `
   <h1>Is tutoring actually the right fit?</h1>
   <p class="deck">Before you sign up for a term — how to tell if the work is too hard, too easy, or just right, and what to ask any tutor on the phone.</p>
 
@@ -135,7 +107,19 @@ const articleInner = `
 
   <h2>Why a term beats book-when-stuck</h2>
   <p>One-off homework rescue keeps everyone in fire-drill mode. A term gives room to find the gap, build one skill, and loop you in between visits.</p>
+`;
 
+const brandedHeader = `
+  <header class="top">
+    <a class="brand" href="${GUIDE_URL}">
+      <img src="${logo}" alt="" width="36" height="36" />
+      <span>ZPD Learning</span>
+    </a>
+    <p class="kicker">A parent page</p>
+  </header>
+`;
+
+const brandedFooter = `
   <footer class="cta">
     <p class="cta-lead"><strong>Want to try us?</strong> One $110 Diagnostic — test fit before any term.</p>
     <p class="cta-contact">
@@ -147,6 +131,18 @@ const articleInner = `
     <p class="legal">Squanch Systems trading as ZPD Learning · ABN 74 198 215 420 · Classroom teachers who tutor, online or in-home, Australia-wide.</p>
   </footer>
 `;
+
+const whiteHeader = `
+  <header class="top">
+    <p class="kicker kicker-left">A parent page</p>
+  </header>
+`;
+
+const whiteFooter = ``;
+
+const articleInner = `${brandedHeader}${articleBody}${brandedFooter}`;
+const whiteInner = `${whiteHeader}${articleBody}${whiteFooter}`;
+
 
 const a4Html = `<!DOCTYPE html>
 <html lang="en-AU">
@@ -252,12 +248,27 @@ const a4Html = `<!DOCTYPE html>
     .cta-contact { font-size: 12px !important; color: #fff !important; font-weight: 700; }
     .cta-url { font-size: 10px !important; color: #93c5fd !important; }
     .legal { margin: 4px 0 0 !important; font-size: 7.5px !important; color: #94a3b8 !important; }
+    .kicker-left { text-align: left; }
+    .gift {
+      margin-top: 8px;
+      padding: 8px 10px 7px;
+      background: #f8fafc;
+      border: 1px solid #e7e5e4;
+      color: #44403c;
+      border-radius: 8px;
+    }
+    .gift p { margin: 0; font-size: 10px; line-height: 1.35; color: #44403c; }
   </style>
 </head>
 <body>
   <div class="sheet">${articleInner}</div>
 </body>
 </html>`;
+
+const a4WhiteHtml = a4Html.replace(
+  `<div class="sheet">${articleInner}</div>`,
+  `<div class="sheet">${whiteInner}</div>`,
+);
 
 const newsletterHtml = `<!DOCTYPE html>
 <html lang="en-AU">
@@ -345,12 +356,27 @@ const newsletterHtml = `<!DOCTYPE html>
     .cta-contact { font-size: 18px !important; color: #fff !important; font-weight: 700; }
     .cta-url { font-size: 14px !important; color: #93c5fd !important; word-break: break-all; }
     .legal { margin: 8px 0 0 !important; font-size: 11px !important; color: #94a3b8 !important; }
+    .kicker-left { text-align: left; }
+    .gift {
+      margin-top: 16px;
+      padding: 16px 16px 14px;
+      background: #f8fafc;
+      border: 1px solid #e7e5e4;
+      color: #44403c;
+      border-radius: 10px;
+    }
+    .gift p { margin: 0; font-size: 15px; line-height: 1.4; color: #44403c; }
   </style>
 </head>
 <body>
   <div class="sheet">${articleInner}</div>
 </body>
 </html>`;
+
+const newsletterWhiteHtml = newsletterHtml.replace(
+  `<div class="sheet">${articleInner}</div>`,
+  `<div class="sheet">${whiteInner}</div>`,
+);
 
 const writeTmp = (name, html) => {
   const file = path.join(OUT_DIR, name);
@@ -412,8 +438,63 @@ const main = async () => {
       fullPage: true,
     });
 
+    const a4WhitePage = await browser.newPage();
+    const a4WhitePath = writeTmp("_guide-a4-white.html", a4WhiteHtml);
+    await a4WhitePage.goto(`file://${a4WhitePath}`, { waitUntil: "networkidle0" });
+    const pdfWhitePath = path.join(OUT_DIR, "is-tutoring-the-right-fit-whitelabel.pdf");
+    await a4WhitePage.pdf({
+      path: pdfWhitePath,
+      format: "A4",
+      printBackground: true,
+      preferCSSPageSize: true,
+      margin: { top: "0", right: "0", bottom: "0", left: "0" },
+    });
+    await a4WhitePage.setViewport({
+      width: 794,
+      height: 1123,
+      deviceScaleFactor: 2,
+    });
+    await a4WhitePage.screenshot({
+      path: path.join(OUT_DIR, "is-tutoring-the-right-fit-whitelabel-a4.png"),
+      type: "png",
+      clip: { x: 0, y: 0, width: 794, height: 1123 },
+    });
+
+    const nlWhitePage = await browser.newPage();
+    const nlWhitePath = writeTmp("_guide-newsletter-white.html", newsletterWhiteHtml);
+    await nlWhitePage.goto(`file://${nlWhitePath}`, { waitUntil: "networkidle0" });
+    const nlWhiteHeight = await nlWhitePage.evaluate(() => {
+      const sheet = document.querySelector(".sheet");
+      return Math.ceil(sheet.getBoundingClientRect().height);
+    });
+    await nlWhitePage.setViewport({
+      width: 640,
+      height: nlWhiteHeight,
+      deviceScaleFactor: 2,
+    });
+    await nlWhitePage.screenshot({
+      path: path.join(OUT_DIR, "is-tutoring-the-right-fit-whitelabel-newsletter.png"),
+      type: "png",
+      fullPage: true,
+    });
+
     fs.unlinkSync(a4Path);
     fs.unlinkSync(nlPath);
+    fs.unlinkSync(a4WhitePath);
+    fs.unlinkSync(nlWhitePath);
+
+    const assets = path.join(ROOT, "marketing", "phase-1-quick-wins", "guide-assets");
+    fs.mkdirSync(assets, { recursive: true });
+    for (const name of [
+      "is-tutoring-the-right-fit.pdf",
+      "is-tutoring-the-right-fit-a4.png",
+      "is-tutoring-the-right-fit-newsletter.png",
+      "is-tutoring-the-right-fit-whitelabel.pdf",
+      "is-tutoring-the-right-fit-whitelabel-a4.png",
+      "is-tutoring-the-right-fit-whitelabel-newsletter.png",
+    ]) {
+      fs.copyFileSync(path.join(OUT_DIR, name), path.join(assets, name));
+    }
 
     console.log(
       JSON.stringify(
@@ -422,6 +503,10 @@ const main = async () => {
           a4: "public/guides/is-tutoring-the-right-fit-a4.png",
           newsletter: "public/guides/is-tutoring-the-right-fit-newsletter.png",
           newsletterHeight: nlHeight,
+          whitePdf: path.relative(ROOT, pdfWhitePath),
+          whiteA4: "public/guides/is-tutoring-the-right-fit-whitelabel-a4.png",
+          whiteNewsletter: "public/guides/is-tutoring-the-right-fit-whitelabel-newsletter.png",
+          whiteNewsletterHeight: nlWhiteHeight,
         },
         null,
         2,

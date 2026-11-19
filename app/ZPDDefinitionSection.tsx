@@ -18,10 +18,7 @@ const ZPDDefinitionSection = () => {
 
       <div className="relative z-10 mx-auto grid w-full max-w-6xl gap-6 sm:gap-10 lg:min-h-screen lg:grid-cols-2 lg:items-center lg:gap-16">
         <div className="px-6 py-10 sm:py-16 lg:py-20">
-          <h2
-            className="font-antipasto mb-1.5 text-3xl font-light text-gray-900 dark:text-white sm:mb-2 sm:text-4xl lg:text-5xl"
-            style={{ letterSpacing: "0.08em" }}
-          >
+          <h2 className="mb-1.5 text-3xl font-semibold tracking-tight text-gray-900 dark:text-white sm:mb-2 sm:text-4xl lg:text-5xl">
             ZPD
           </h2>
           <p className="mb-1 text-lg text-gray-700 dark:text-gray-300 sm:text-xl md:text-2xl">

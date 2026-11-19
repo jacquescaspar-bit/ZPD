@@ -48,13 +48,20 @@ Subject: `Re: [original subject]` unless noted. Keep it short.
 
 ### `stop`
 
+Unsubscribe is a potential yes. Send the **white-label** flyer (no logo, no phone, no Diagnostic, no URL). Zero ask. Then DNC. Never nudge.
+
 ```
 Hi [Name],
 
-Understood — I won’t email again. Sorry for the noise.
+You're off the list — I won't email again.
 
+There's a parent page attached with no branding and no contact details. Please use it as you see fit.
+
+All the best,
 Jacques
 ```
+
+Attach `is-tutoring-the-right-fit-whitelabel.pdf` and `is-tutoring-the-right-fit-whitelabel-newsletter.png`.
 
 ### `yes-link`
 

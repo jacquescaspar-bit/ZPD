@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
-import localFont from "next/font/local";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import DevThemeToggle from "@/components/DevThemeToggle";
@@ -17,25 +16,6 @@ const inter = Inter({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
   variable: "--font-inter",
-  display: "swap",
-});
-
-const antipasto = localFont({
-  src: [
-    {
-      path: "../public/antipasto/Antipasto_extralight.otf",
-      weight: "200",
-    },
-    {
-      path: "../public/antipasto/Antipasto_regular.otf",
-      weight: "400",
-    },
-    {
-      path: "../public/antipasto/Antipasto_extrabold.otf",
-      weight: "800",
-    },
-  ],
-  variable: "--font-antipasto",
   display: "swap",
 });
 
@@ -121,11 +101,11 @@ const RootLayout = ({
 }>) => (
   <html
     suppressHydrationWarning
-    className={`${inter.variable} ${antipasto.variable}`}
+    className={`${inter.variable} ${inter.className}`}
     dir="ltr"
     lang="en"
   >
-    <body className="antialiased bg-[var(--background)] text-[var(--foreground)] min-h-screen font-sans">
+    <body className="antialiased bg-[var(--background)] text-[var(--foreground)] min-h-screen">
       {isDev ? (
         <Script id="zpd-dev-theme" strategy="beforeInteractive">
           {`(function(){try{var h=location.hostname;if(h!=='localhost'&&h!=='127.0.0.1'&&!h.endsWith('.local'))return;var t=localStorage.getItem('zpd-dev-theme');if(t==='light'||t==='dark'){document.documentElement.dataset.devTheme=t;document.documentElement.style.colorScheme=t;}}catch(e){}})();`}

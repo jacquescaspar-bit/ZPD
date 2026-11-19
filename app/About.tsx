@@ -4,10 +4,7 @@ const About = () => (
     id="about"
   >
     <div className="text-center py-16">
-      <h2
-        className="text-5xl font-light mb-12 text-gray-900 dark:text-white"
-        style={{ letterSpacing: "0.1em" }}
-      >
+      <h2 className="text-5xl font-semibold tracking-tight mb-12 text-gray-900 dark:text-white">
         About ZPD Learning
       </h2>
       <p className="text-xl leading-relaxed text-gray-600 dark:text-gray-300 mb-8">

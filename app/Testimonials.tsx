@@ -86,10 +86,7 @@ const Testimonials = () => {
       onMouseLeave={() => setIsPaused(false)}
     >
       <div className="mx-auto w-full max-w-3xl py-16 text-center">
-        <h2
-          className="font-antipasto mb-3 text-4xl font-light text-gray-900 dark:text-white sm:text-5xl"
-          style={{ letterSpacing: "0.08em" }}
-        >
+        <h2 className="mb-3 text-4xl font-semibold tracking-tight text-gray-900 dark:text-white sm:text-5xl">
           What Families Say
         </h2>
         <p className="mb-12 text-base text-gray-600 dark:text-gray-400 sm:text-lg">

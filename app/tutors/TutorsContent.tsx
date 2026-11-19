@@ -166,13 +166,7 @@ const TutorsContent = () => {
           />
           <Container className="relative py-14 sm:py-16" size="md">
             <div className="max-w-3xl mx-auto text-center text-white">
-              <h2
-                className="text-2xl sm:text-4xl font-light mb-4"
-                style={{
-                  fontFamily: "var(--font-antipasto)",
-                  letterSpacing: "0.08em",
-                }}
-              >
+              <h2 className="text-2xl sm:text-4xl font-semibold tracking-tight mb-4">
                 Teach in the zone
               </h2>
               <p className="text-blue-100 mb-8 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
@@ -208,13 +202,7 @@ const TutorsContent = () => {
         <Container className="py-16 sm:py-20" size="lg">
           <section className="scroll-mt-24" id="our-tutors">
             <div className="text-center mb-12">
-              <h2
-                className="text-3xl sm:text-4xl font-light text-gray-900 dark:text-white mb-4"
-                style={{
-                  fontFamily: "var(--font-antipasto)",
-                  letterSpacing: "0.08em",
-                }}
-              >
+              <h2 className="text-3xl sm:text-4xl font-semibold tracking-tight text-gray-900 dark:text-white mb-4">
                 Who teaches with ZPD
               </h2>
               <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed text-base sm:text-lg">
@@ -277,10 +265,7 @@ const TutorsContent = () => {
                 aria-hidden
                 className="absolute inset-x-0 top-0 h-1.5 bg-[var(--primary)]"
               />
-              <h2
-                className="font-antipasto mb-3 text-3xl font-light text-gray-900 dark:text-white sm:text-4xl"
-                style={{ letterSpacing: "0.08em" }}
-              >
+              <h2 className="mb-3 text-3xl font-semibold tracking-tight text-gray-900 dark:text-white sm:text-4xl">
                 Ready to start?
               </h2>
               <p className="mx-auto mb-8 max-w-xl text-base text-gray-600 dark:text-gray-400 sm:text-lg leading-relaxed">

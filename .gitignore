@@ -51,3 +51,30 @@ node_modules
 .DS_Store
 
 .env*
+
+# outreach lists (emails). Never commit.
+/marketing/tracking/zp.txt
+/marketing/tracking/hold/
+/marketing/tracking/*queue*.csv
+/marketing/tracking/*progress*.csv
+/marketing/tracking/do-not-contact.csv
+/marketing/tracking/outreach.csv
+/marketing/tracking/sent.csv
+/marketing/tracking/reply-log.csv
+/marketing/tracking/placement-opportunities.csv
+/marketing/tracking/followup-tracker.csv
+/marketing/tracking/followup-due.csv
+/marketing/tracking/*-send.log
+/marketing/tracking/wave-supervisor.log
+/marketing/tracking/wave-supervisor.lock
+/marketing/tracking/wave-status.txt
+/marketing/tracking/skip-emails.txt
+/marketing/tracking/skip-keys.csv
+/marketing/tracking/contacted-orgs.csv
+
+# reply-sync local state (never commit)
+/marketing/tracking/.zoho-reply-sync-state.json
+/marketing/tracking/needs-review.csv
+/marketing/tracking/contact-status.csv
+/marketing/tracking/warm-contacts.csv
+/marketing/tracking/daily-send-plan.csv

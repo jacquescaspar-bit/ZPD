@@ -147,12 +147,8 @@ const Nav = () => {
           size="full"
         >
           <a
-            className="text-3xl md:text-4xl whitespace-nowrap leading-tight text-gray-900 dark:text-white"
+            className="text-3xl md:text-4xl whitespace-nowrap leading-tight font-semibold tracking-tight text-gray-900 dark:text-white"
             href="/"
-            style={{
-              fontFamily: "var(--font-antipasto)",
-              letterSpacing: "0.08em",
-            }}
           >
             <span className="font-medium">ZPD</span>
             <span className="font-light ml-1">learning</span>
@@ -160,12 +156,10 @@ const Nav = () => {
           <div className="flex flex-row items-center space-x-6 md:space-x-8">
             {pathname === "/enrol" ? (
               <a
-                className="text-lg md:text-xl text-center leading-snug relative transition-all duration-300 font-bold after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:transform after:scale-x-100"
+                className="text-lg md:text-xl text-center leading-snug relative transition-all duration-300 font-semibold after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:transform after:scale-x-100"
                 href="/enrol"
                 style={
                   {
-                    fontFamily: "var(--font-antipasto)",
-                    letterSpacing: "0.1em",
                     color: "var(--gray-800)",
                     "--after-bg": "var(--gray-800)",
                   } as React.CSSProperties
@@ -175,23 +169,15 @@ const Nav = () => {
               </a>
             ) : showCtaInNav ? (
               <Button
-                className="px-3 md:px-4 py-2 rounded-full font-medium shadow-lg hover:shadow-xl transform hover:scale-105 text-lg md:text-xl tracking-wide transition-all duration-300"
-                style={{
-                  fontFamily: "var(--font-antipasto)",
-                  letterSpacing: "0.1em",
-                }}
+                className="px-3 md:px-4 py-2 rounded-full font-medium shadow-lg hover:shadow-xl transform hover:scale-105 text-lg md:text-xl transition-all duration-300"
                 onClick={() => (window.location.href = "/enrol")}
               >
                 Enrol
               </Button>
             ) : (
               <a
-                className="text-lg md:text-xl text-center leading-snug relative transition-all duration-300 font-light text-gray-900 dark:text-gray-100 hover:text-gray-900 dark:hover:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-900 dark:after:bg-gray-200 after:transform after:scale-x-0 after:transition-transform after:duration-300 after:ease-out after:origin-center"
+                className="text-lg md:text-xl text-center leading-snug relative transition-all duration-300 font-medium text-gray-900 dark:text-gray-100 hover:text-gray-900 dark:hover:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-900 dark:after:bg-gray-200 after:transform after:scale-x-0 after:transition-transform after:duration-300 after:ease-out after:origin-center"
                 href="/enrol"
-                style={{
-                  fontFamily: "var(--font-antipasto)",
-                  letterSpacing: "0.1em",
-                }}
               >
                 Enrol
               </a>
@@ -231,12 +217,8 @@ const Nav = () => {
       {isOpen ? (
         <div className="md:hidden fixed top-4 left-1/2 -translate-x-1/2 z-40">
           <a
-            className="text-3xl whitespace-nowrap leading-tight text-gray-900 dark:text-white"
+            className="text-3xl whitespace-nowrap leading-tight font-semibold tracking-tight text-gray-900 dark:text-white"
             href="/"
-            style={{
-              fontFamily: "var(--font-antipasto)",
-              letterSpacing: "0.08em",
-            }}
             onClick={() => setIsOpen(false)}
           >
             <span className="font-medium">ZPD</span>
@@ -248,11 +230,7 @@ const Nav = () => {
       {/* Mobile CTA - Show on all pages except enrol and insights */}
       {pathname !== "/enrol" && pathname !== "/enrol/insights" ? (
         <Button
-          className={`md:hidden fixed bottom-8 left-8 z-40 w-24 h-12 px-4 py-2 rounded-full font-semibold shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-sm tracking-wide whitespace-nowrap leading-tight ${showCtaInNav ? "opacity-100" : "opacity-0 pointer-events-none"}`}
-          style={{
-            fontFamily: "var(--font-antipasto)",
-            letterSpacing: "0.1em",
-          }}
+          className={`md:hidden fixed bottom-8 left-8 z-40 w-24 h-12 px-4 py-2 rounded-full font-semibold shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-sm whitespace-nowrap leading-tight ${showCtaInNav ? "opacity-100" : "opacity-0 pointer-events-none"}`}
           onClick={() => (window.location.href = "/enrol")}
         >
           Enrol
@@ -264,23 +242,15 @@ const Nav = () => {
         className={`md:hidden fixed top-0 left-0 w-full z-30 flex flex-col justify-start items-start space-y-4 pt-16 pb-6 pl-6 pr-6 transition-opacity duration-300 border-b border-stone-200/60 dark:border-stone-700/60 bg-stone-50/95 dark:bg-stone-900/95 backdrop-blur-md shadow-lg ${isOpen ? "opacity-100" : "opacity-0 pointer-events-none"}`}
       >
         <a
-          className={`text-xl leading-snug relative transition-colors duration-300 ${pathname === "/" ? "font-bold text-gray-800 dark:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-800 dark:after:bg-gray-200 after:transform after:scale-x-100 after:transition-transform after:duration-300 after:ease-out after:origin-center" : "font-light text-gray-900 dark:text-gray-100 hover:text-gray-900 dark:hover:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-900 dark:after:bg-gray-200 after:transform after:scale-x-0 after:transition-transform after:duration-300 after:ease-out after:origin-center"}`}
+          className={`text-xl leading-snug relative transition-colors duration-300 ${pathname === "/" ? "font-semibold text-gray-800 dark:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-800 dark:after:bg-gray-200 after:transform after:scale-x-100 after:transition-transform after:duration-300 after:ease-out after:origin-center" : "font-medium text-gray-900 dark:text-gray-100 hover:text-gray-900 dark:hover:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-900 dark:after:bg-gray-200 after:transform after:scale-x-0 after:transition-transform after:duration-300 after:ease-out after:origin-center"}`}
           href="/"
-          style={{
-            fontFamily: "var(--font-antipasto)",
-            letterSpacing: "0.1em",
-          }}
           onClick={() => setIsOpen(false)}
         >
           Home
         </a>
         <a
-          className={`text-xl leading-snug relative transition-colors duration-300 ${pathname === "/enrol" ? "font-bold text-gray-800 dark:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-800 dark:after:bg-gray-200 after:transform after:scale-x-100 after:transition-transform after:duration-300 after:ease-out after:origin-center" : "font-light text-gray-900 dark:text-gray-100 hover:text-gray-900 dark:hover:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-900 dark:after:bg-gray-200 after:transform after:scale-x-0 after:transition-transform after:duration-300 after:ease-out after:origin-center"}`}
+          className={`text-xl leading-snug relative transition-colors duration-300 ${pathname === "/enrol" ? "font-semibold text-gray-800 dark:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-800 dark:after:bg-gray-200 after:transform after:scale-x-100 after:transition-transform after:duration-300 after:ease-out after:origin-center" : "font-medium text-gray-900 dark:text-gray-100 hover:text-gray-900 dark:hover:text-gray-200 after:absolute after:bottom-[-10px] after:left-0 after:right-0 after:h-[1px] after:bg-gray-900 dark:after:bg-gray-200 after:transform after:scale-x-0 after:transition-transform after:duration-300 after:ease-out after:origin-center"}`}
           href="/enrol"
-          style={{
-            fontFamily: "var(--font-antipasto)",
-            letterSpacing: "0.1em",
-          }}
           onClick={() => setIsOpen(false)}
         >
           Enrol

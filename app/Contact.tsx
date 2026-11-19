@@ -4,18 +4,12 @@ const Contact = () => (
     id="contact"
   >
     <div className="w-full py-16">
-      <h2
-        className="text-5xl font-light mb-12 text-center text-gray-900 dark:text-white"
-        style={{ letterSpacing: "0.1em" }}
-      >
+      <h2 className="text-5xl font-semibold tracking-tight mb-12 text-center text-gray-900 dark:text-white">
         Contact Us
       </h2>
       <div className="grid md:grid-cols-2 gap-8">
         <div className="text-left">
-          <h3
-            className="text-2xl font-normal mb-4 text-gray-900 dark:text-white"
-            style={{ letterSpacing: "0.08em" }}
-          >
+          <h3 className="text-2xl font-semibold tracking-tight mb-4 text-gray-900 dark:text-white">
             Get in Touch
           </h3>
           <p

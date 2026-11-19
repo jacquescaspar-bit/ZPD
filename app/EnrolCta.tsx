@@ -11,10 +11,7 @@ const EnrolCta = () => (
         aria-hidden
         className="absolute inset-x-0 top-0 h-1 bg-[var(--primary)]"
       />
-      <h2
-        className="font-antipasto mb-3 text-3xl font-light text-gray-900 dark:text-white sm:text-4xl"
-        style={{ letterSpacing: "0.08em" }}
-      >
+      <h2 className="mb-3 text-3xl font-semibold tracking-tight text-gray-900 dark:text-white sm:text-4xl">
         Ready to start?
       </h2>
       <p className="mx-auto mb-8 max-w-xl text-base text-gray-600 dark:text-gray-400 sm:text-lg">

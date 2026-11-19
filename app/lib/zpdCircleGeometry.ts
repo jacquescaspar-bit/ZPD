@@ -46,11 +46,11 @@ export const ZPD_LABEL_CENTER_CLASS =
   "absolute inset-0 flex items-center justify-center text-center leading-none";
 
 export const ZPD_LABEL_CLASS =
-  "font-antipasto select-none text-3xl font-extralight tracking-wide text-gray-600 dark:text-gray-300 md:text-4xl";
+  "select-none text-3xl font-light tracking-wide text-gray-600 dark:text-gray-300 md:text-4xl";
 
 /** 25% larger than known: size, weight (200→250), kerning (0.025em→0.03125em). */
 export const ZPD_GROWN_LABEL_CLASS =
-  "font-antipasto select-none text-[2.34375rem] font-[250] tracking-[0.03125em] text-gray-600 dark:text-gray-300 md:text-[2.8125rem]";
+  "select-none text-[2.34375rem] font-light tracking-[0.03125em] text-gray-600 dark:text-gray-300 md:text-[2.8125rem]";
 
 /** vw-scaled on mobile so outer rings fill the device; fixed px from md up. */
 export const innerSizeClass =

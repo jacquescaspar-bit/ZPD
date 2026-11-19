@@ -2,10 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-.font-antipasto {
-  font-family: var(--font-antipasto);
-}
-
 .zpd-bg-letter {
   color: rgb(156 163 175 / 0.1);
 }

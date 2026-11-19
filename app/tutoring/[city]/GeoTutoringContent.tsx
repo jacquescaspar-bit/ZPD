@@ -96,7 +96,7 @@ const GeoTutoringContent = ({ citySlug }: GeoTutoringContentProps) => {
           </section>
 
           <div className="text-center rounded-2xl border border-gray-200/80 bg-white/95 dark:bg-gray-800/95 p-8 shadow-lg">
-            <h2 className="text-2xl font-light text-gray-900 dark:text-white mb-4 font-antipasto">
+            <h2 className="text-2xl font-semibold tracking-tight text-gray-900 dark:text-white mb-4">
               Start in the ZPD
             </h2>
             <p className="text-gray-600 dark:text-gray-400 mb-6 max-w-lg mx-auto">

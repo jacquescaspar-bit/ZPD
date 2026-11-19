@@ -1,7 +1,7 @@
 # Outreach templates (16 Oct 2026)
 
 Rules: neutral and free. No sales pitch, no /enrol, no promo codes, never offer to pay. The CTA lives only on our site.
-Open with a genuine detail or "Not sure if this is useful, but…". Sign off "Cheers," + ZPD HTML signature. Short and plain. Don't tell people what they can do with the material (no "feel free to print").
+Open with "I'm Jacques from ZPD Learning" and the offer. Be direct. Do not hedge with "not sure if this is useful". Do not invite them to ignore the email (that contradicts a follow-up). Sign off "Cheers," + ZPD HTML signature. Short and plain. Don't tell people what they can do with the material (no "feel free to print").
 
 Tracked link stem: `https://zpdlearning.com/blog/is-tutoring-the-right-fit?utm_campaign=guide&utm_medium=email&utm_source=`
 
@@ -11,13 +11,11 @@ Subject: For the {School} P&C newsletter?
 
 Hi {Name or "there"},
 
-Not sure if this is useful, but I wrote a short, free guide for parents wondering whether tutoring is the right next step: how to tell if the work is too hard, too easy or just right, and what to ask any tutor before signing up.
+This short parent page is for the {School} P&C newsletter. It covers how to tell whether tutoring is the right fit: too hard, too easy or about right.
 
-If it suits a newsletter or a parent post, here's a ready-to-use line:
+https://zpdlearning.com/blog/is-tutoring-the-right-fit?utm_campaign=guide&utm_medium=email&utm_source=pc-email
 
-> Is tutoring actually the right fit? A 3-minute read for parents: https://zpdlearning.com/blog/is-tutoring-the-right-fit?utm_campaign=guide&utm_medium=email&utm_source=pc-email
-
-The newsletter image is attached in case that's easier. No cost, and no need to reply if it isn't a fit.
+The newsletter image is attached in case that's easier. Happy for you to share it as is.
 
 Cheers,
 {signature}
@@ -28,7 +26,7 @@ Subject: When parents ask about tutoring
 
 Hi {Name or "team"},
 
-{Genuine detail, e.g. "I saw you run school-readiness groups in {suburb}." – or "Not sure if this is useful, but…"}
+{Genuine detail, e.g. "I saw you run school-readiness groups in {suburb}."}
 
 Parents often ask clinicians whether tutoring would help alongside therapy. We put together a one-page guide that helps them work out whether their child needs it, and what to ask any tutor first. The PDF is attached.
 

@@ -9,6 +9,7 @@ A PNG or JPEG **cannot** hold a clickable link. Pixels only. The click has to li
 | `public/guides/is-tutoring-the-right-fit.pdf` (copy in `phase-1-quick-wins/guide-assets/`) | Print / attach as a handout. Links work in Preview, Acrobat, and browsers.                  |
 | `public/guides/is-tutoring-the-right-fit-a4.png`                                           | One-page image for print newsletters / Word.                                                |
 | `public/guides/is-tutoring-the-right-fit-newsletter.png` (copy in `guide-assets/`)         | Digital newsletters. Paste the image. URL is printed on it. Operator inlines this on T5/T4. |
+| `is-tutoring-the-right-fit-whitelabel.pdf` / `-newsletter.png`                             | Unsubscribe gift. No logo, no phone, no Diagnostic, no URL. Zero ask. Then DNC.             |
 | `public/guides/newsletter-embed.html`                                                      | HTML wrap: image already linked. Paste HTML if the CMS allows it.                           |
 
 Rebuild after copy changes: `pnpm guide:print`
