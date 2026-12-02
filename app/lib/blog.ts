@@ -23,6 +23,15 @@ export interface BlogPost extends BlogPostMeta {
 const estimateReadMinutes = (content: string): number =>
   Math.max(3, Math.round(content.split(/\s+/).length / 200));
 
+// gray-matter turns an unquoted YAML date into a Date. String(date) is a
+// weekday sentence, so sorting that puts "Wed" after "Mon" instead of by day.
+const formatDate = (value: unknown): string => {
+  if (value instanceof Date && !Number.isNaN(value.getTime())) {
+    return value.toISOString().slice(0, 10);
+  }
+  return String(value).slice(0, 10);
+};
+
 const parseFile = (filename: string): BlogPost => {
   const filePath = path.join(BLOG_DIR, filename);
   const raw = fs.readFileSync(filePath, "utf8");
@@ -34,7 +43,7 @@ const parseFile = (filename: string): BlogPost => {
   return {
     slug: String(data.slug),
     title: String(data.title),
-    date: String(data.date),
+    date: formatDate(data.date),
     year,
     quarter,
     excerpt: String(data.excerpt),
