@@ -13,7 +13,7 @@ import {
 export const metadata: Metadata = {
   title: "Blog | ZPD Learning",
   description:
-    "Practical notes for parents on tutoring fit, classroom-active teachers, term plans, and trying a Diagnostic before you commit.",
+    "Practical notes for parents on how to choose a tutor, classroom-active teachers, term plans, and trying a Diagnostic before you commit.",
   openGraph: {
     title: "ZPD Learning Blog",
     description:
@@ -45,8 +45,8 @@ const BlogPage = () => {
               Blog
             </h1>
             <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
-              Notes for parents on fit, tutors, and what to ask before you pay
-              for a term.
+              Notes for parents on how to choose a tutor, and what to ask before
+              you pay for a term.
             </p>
           </header>
 

@@ -4,7 +4,7 @@ title: How to choose a tutor
 date: 2026-03-01
 year: 2026
 quarter: 1
-excerpt: Before you sign up for a term — how to tell if the work is too hard, too easy, or just right, and what to ask any tutor on the phone.
+excerpt: What to ask a tutor before you pay for a term, and how to tell if the work is too hard, too easy, or about right.
 pinned: true
 ---
 
