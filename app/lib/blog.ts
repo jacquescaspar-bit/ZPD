@@ -20,18 +20,6 @@ export interface BlogPost extends BlogPostMeta {
   content: string;
 }
 
-export interface BlogQuarter {
-  year: number;
-  quarter: 1 | 2 | 3 | 4;
-  label: string;
-  posts: BlogPostMeta[];
-}
-
-const quarterLabel = (year: number, quarter: number): string => {
-  const names = ["Jan–Mar", "Apr–Jun", "Jul–Sep", "Oct–Dec"] as const;
-  return `${year} · Q${quarter} (${names[quarter - 1]})`;
-};
-
 const estimateReadMinutes = (content: string): number =>
   Math.max(3, Math.round(content.split(/\s+/).length / 200));
 
@@ -73,64 +61,5 @@ export const getAllPosts = (): BlogPost[] => {
 
 export const getPostBySlug = (slug: string): BlogPost | null =>
   getAllPosts().find((p) => p.slug === slug) ?? null;
-
-export const getPinnedPost = (): BlogPost | null =>
-  getAllPosts().find((p) => p.pinned) ?? null;
-
-export const getLatestQuarter = (): {
-  year: number;
-  quarter: 1 | 2 | 3 | 4;
-} => {
-  const posts = getAllPosts().filter((p) => !p.pinned);
-  const [latest] = posts;
-  if (!latest) return { year: new Date().getFullYear(), quarter: 1 };
-  return { year: latest.year, quarter: latest.quarter };
-};
-
-export const getRecentQuarterPosts = (): BlogPostMeta[] => {
-  const { year, quarter } = getLatestQuarter();
-  return getAllPosts()
-    .filter((p) => !p.pinned && p.year === year && p.quarter === quarter)
-    .map(({ content: _c, ...meta }) => meta);
-};
-
-export const getArchiveYears = (): number[] => {
-  const years = new Set(getAllPosts().map((p) => p.year));
-  return [...years].sort((a, b) => b - a);
-};
-
-export const getQuartersForYear = (year: number): BlogQuarter[] => {
-  const posts = getAllPosts().filter((p) => p.year === year);
-  const quarters = new Set(posts.map((p) => p.quarter));
-
-  return [...quarters]
-    .sort((a, b) => b - a)
-    .map((quarter) => ({
-      year,
-      quarter,
-      label: quarterLabel(year, quarter),
-      posts: posts
-        .filter((p) => p.quarter === quarter)
-        .map(({ content: _c, ...meta }) => meta)
-        .sort((a, b) => b.date.localeCompare(a.date)),
-    }));
-};
-
-export const getOlderQuarters = (): BlogQuarter[] => {
-  const { year: latestYear, quarter: latestQuarter } = getLatestQuarter();
-  const quarters: BlogQuarter[] = [];
-
-  for (const y of getArchiveYears()) {
-    for (const q of getQuartersForYear(y)) {
-      const isCurrent = q.year === latestYear && q.quarter === latestQuarter;
-      if (!isCurrent) quarters.push(q);
-    }
-  }
-
-  return quarters.sort((a, b) => {
-    if (a.year !== b.year) return b.year - a.year;
-    return b.quarter - a.quarter;
-  });
-};
 
 export const getAllSlugs = (): string[] => getAllPosts().map((p) => p.slug);

@@ -4,11 +4,7 @@ import Nav from "@/Nav";
 import PageShell from "@/components/PageShell";
 import { Container } from "@/components/ui";
 import PostCard from "@/blog/components/PostCard";
-import {
-  getPinnedPost,
-  getRecentQuarterPosts,
-  getLatestQuarter,
-} from "@/lib/blog";
+import { getAllPosts } from "@/lib/blog";
 
 export const metadata: Metadata = {
   title: "Blog | ZPD Learning",
@@ -22,15 +18,8 @@ export const metadata: Metadata = {
   },
 };
 
-const quarterHeading = (year: number, quarter: number) => {
-  const labels = ["Jan–Mar", "Apr–Jun", "Jul–Sep", "Oct–Dec"] as const;
-  return `${year} · ${labels[quarter - 1]}`;
-};
-
 const BlogPage = () => {
-  const pinned = getPinnedPost();
-  const recent = getRecentQuarterPosts();
-  const { year, quarter } = getLatestQuarter();
+  const posts = getAllPosts();
 
   return (
     <PageShell>
@@ -50,35 +39,11 @@ const BlogPage = () => {
             </p>
           </header>
 
-          {pinned ? (
-            <section className="mb-12">
-              <PostCard pinned post={pinned} />
-            </section>
-          ) : null}
-
-          <section>
-            <div className="flex flex-wrap items-end justify-between gap-4 mb-6">
-              <div>
-                <h2 className="text-2xl font-semibold text-gray-900 dark:text-white">
-                  Recent posts
-                </h2>
-                <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">
-                  {quarterHeading(year, quarter)}
-                </p>
-              </div>
-              <Link
-                className="text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline"
-                href="/blog/archive"
-              >
-                Older →
-              </Link>
-            </div>
-            <div className="space-y-6">
-              {recent.map((post) => (
-                <PostCard key={post.slug} post={post} />
-              ))}
-            </div>
-          </section>
+          <div className="space-y-6">
+            {posts.map((post) => (
+              <PostCard key={post.slug} pinned={post.pinned} post={post} />
+            ))}
+          </div>
 
           <p className="text-center mt-12">
             <Link

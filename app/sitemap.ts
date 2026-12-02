@@ -62,12 +62,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/blog/archive`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.5,
-    },
-    {
       url: `${baseUrl}/privacy`,
       lastModified: now,
       changeFrequency: "yearly",
@@ -109,13 +103,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: post.pinned ? 0.9 : 0.65,
   }));
 
-  const archiveYears = [...new Set(getAllPosts().map((p) => p.year))];
-  const archivePages: MetadataRoute.Sitemap = archiveYears.map((year) => ({
-    url: `${baseUrl}/blog/archive/${year}`,
-    lastModified: now,
-    changeFrequency: "yearly",
-    priority: 0.4,
-  }));
-
-  return [...staticPages, ...tutoringPages, ...blogPosts, ...archivePages];
+  return [...staticPages, ...tutoringPages, ...blogPosts];
 }

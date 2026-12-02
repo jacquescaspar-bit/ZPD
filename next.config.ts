@@ -49,6 +49,8 @@ const nextConfig: NextConfig = {
         destination: GUIDE,
         permanent: true,
       },
+      { source: "/blog/archive", destination: "/blog", permanent: true },
+      { source: "/blog/archive/:year", destination: "/blog", permanent: true },
     ];
   },
 };

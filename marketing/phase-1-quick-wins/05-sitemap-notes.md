@@ -2,10 +2,10 @@
 
 ## Blog (current)
 
-- Index: `/blog` — pinned guide + latest quarter (4 posts)
+- Index: `/blog` — every post, newest first
 - Posts: `/blog/[slug]` — from `content/blog/*.md`
-- Archive: `/blog/archive` and `/blog/archive/[year]`
-- Sitemap: `app/sitemap.ts` includes all post slugs + archive years
+- Old archive URLs `/blog/archive` and `/blog/archive/[year]` redirect to `/blog`
+- Sitemap: `app/sitemap.ts` includes all post slugs
 
 ## Submit to Google
 
