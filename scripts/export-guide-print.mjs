@@ -17,7 +17,7 @@ import puppeteer from "puppeteer";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_DIR = path.join(ROOT, "public", "guides");
-const GUIDE_URL = "https://zpdlearning.com/blog/is-tutoring-the-right-fit";
+const GUIDE_URL = "https://zpdlearning.com/blog/how-to-choose-a-tutor";
 const SITE_URL = "https://zpdlearning.com";
 const PHONE = "1300 990 443";
 const PHONE_TEL = "1300990443";
@@ -42,7 +42,7 @@ const sharedCss = `
 `;
 
 const articleBody = `
-  <h1>Is tutoring actually the right fit?</h1>
+  <h1>How to choose a tutor</h1>
   <p class="deck">Before you sign up for a term — how to tell if the work is too hard, too easy, or just right, and what to ask any tutor on the phone.</p>
 
   <p>You've probably seen this kitchen table.</p>
@@ -148,7 +148,7 @@ const a4Html = `<!DOCTYPE html>
 <html lang="en-AU">
 <head>
   <meta charset="utf-8" />
-  <title>Is tutoring actually the right fit?</title>
+  <title>How to choose a tutor</title>
   <style>
     ${sharedCss}
     @page { size: A4; margin: 0; }
@@ -274,7 +274,7 @@ const newsletterHtml = `<!DOCTYPE html>
 <html lang="en-AU">
 <head>
   <meta charset="utf-8" />
-  <title>Is tutoring actually the right fit?</title>
+  <title>How to choose a tutor</title>
   <style>
     ${sharedCss}
     body { width: 640px; background: #fff; }

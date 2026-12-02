@@ -29,4 +29,4 @@ Too hard → you're paying for anxiety.
 
 Name's on the tin. We plan sessions to stay in the middle — with tutors who know what's happening in classrooms this year.
 
-For the full parent checklist, read [Is tutoring actually the right fit?](/blog/is-tutoring-the-right-fit).
+For the full parent checklist, read [How to choose a tutor](/blog/how-to-choose-a-tutor).

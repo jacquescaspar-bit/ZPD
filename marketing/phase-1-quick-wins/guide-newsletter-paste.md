@@ -35,7 +35,7 @@ If they can hyperlink an image: point it at that URL.
 <a href="https://zpdlearning.com/blog/is-tutoring-the-right-fit">
   <img
     src="https://zpdlearning.com/guides/is-tutoring-the-right-fit-newsletter.png"
-    alt="Is tutoring actually the right fit? A parent page from ZPD Learning"
+    alt="How to choose a tutor. A parent page from ZPD Learning"
     width="600"
     style="max-width:100%;height:auto;border:0;display:block;"
   />

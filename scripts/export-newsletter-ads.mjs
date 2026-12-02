@@ -17,7 +17,7 @@ const OUT_DIR = path.join(ROOT, "public", "guides");
 const ASSET_DIR = path.join(ROOT, "marketing", "phase-1-quick-wins", "ad-assets");
 
 const HOME = "https://zpdlearning.com";
-const GUIDE = "https://zpdlearning.com/blog/is-tutoring-the-right-fit";
+const GUIDE = "https://zpdlearning.com/blog/how-to-choose-a-tutor";
 const ENROL = "https://zpdlearning.com/enrol?promo=GROW50";
 const DIAGNOSTIC = "https://zpdlearning.com/enrol?plan=trial&promo=GROW50";
 const PHONE = "1300 990 443";
@@ -275,7 +275,7 @@ const fullHtml = (qr) => `<!DOCTYPE html>
         <li>What’s the plan for the term — not this week’s homework?</li>
         <li>Can we try one hour before I pay for a term?</li>
       </ol>
-      <p class="more">Read more → <a href="${GUIDE}"><span>zpdlearning.com/blog/is-tutoring-the-right-fit</span></a></p>
+      <p class="more">Read more → <a href="${GUIDE}"><span>zpdlearning.com/blog/how-to-choose-a-tutor</span></a></p>
     </section>
 
     <section class="panel sell">
@@ -450,7 +450,7 @@ const halfHtml = (qr) => `<!DOCTYPE html>
           <li>What’s the plan for the term — not this week’s homework?</li>
           <li>Can we try one hour before I pay for a term?</li>
         </ol>
-        <p class="more">Read more → <a href="${GUIDE}"><span>zpdlearning.com/blog/is-tutoring-the-right-fit</span></a></p>
+        <p class="more">Read more → <a href="${GUIDE}"><span>zpdlearning.com/blog/how-to-choose-a-tutor</span></a></p>
       </section>
       <section class="panel sell">
         <p class="label">Why ZPD Learning</p>
@@ -574,7 +574,7 @@ const quarterHtml = (qr) => `<!DOCTYPE html>
       <div class="foot">
         <div class="qr"><img src="${qr}" alt="QR to Diagnostic Discovery with GROW50" /></div>
         <p><a href="${DIAGNOSTIC}">zpdlearning.com/enrol</a><br>${PHONE}<br>
-        <span class="more">Read more → zpdlearning.com/blog/is-tutoring-the-right-fit</span></p>
+        <span class="more">Read more → zpdlearning.com/blog/how-to-choose-a-tutor</span></p>
       </div>
     </section>
   </div>

@@ -85,9 +85,7 @@ const BlogPostPage = async ({ params }: BlogPostPageProps) => {
               <SharePostLink slug={post.slug} />
             </div>
 
-            <GuideCta
-              showGuideOffer={post.slug === "is-tutoring-the-right-fit"}
-            />
+            <GuideCta showGuideOffer={post.slug === "how-to-choose-a-tutor"} />
 
             <div className="no-print mt-8 text-center">
               <Link

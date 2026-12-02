@@ -65,7 +65,7 @@ const SiteFooter = () => (
             <li>
               <a
                 className="text-gray-400 hover:text-white transition-colors"
-                href="/blog/is-tutoring-the-right-fit"
+                href="/blog/how-to-choose-a-tutor"
               >
                 Parent&apos;s guide to ZPD
               </a>

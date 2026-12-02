@@ -28,4 +28,4 @@ Paying for ten sessions of content they already own. No stretch, no growth, your
 
 ---
 
-Right fit matters both directions. [Read the full guide](/blog/is-tutoring-the-right-fit).
+Right fit matters both directions. [Read the full guide](/blog/how-to-choose-a-tutor).

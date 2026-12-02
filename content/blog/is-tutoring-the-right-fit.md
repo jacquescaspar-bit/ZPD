@@ -1,6 +1,6 @@
 ---
-slug: is-tutoring-the-right-fit
-title: Is tutoring actually the right fit?
+slug: how-to-choose-a-tutor
+title: How to choose a tutor
 date: 2026-03-01
 year: 2026
 quarter: 1

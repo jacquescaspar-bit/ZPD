@@ -28,4 +28,4 @@ Doing it for them. Shouting. Switching tutors every month without diagnosing why
 
 ---
 
-If this sounds like your house, start with [fit, not more hours](/blog/is-tutoring-the-right-fit).
+If this sounds like your house, start with [fit, not more hours](/blog/how-to-choose-a-tutor).

@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const GUIDE = "/blog/is-tutoring-the-right-fit";
+const GUIDE = "/blog/how-to-choose-a-tutor";
 
 const nextConfig: NextConfig = {
   eslint: {
@@ -34,6 +34,11 @@ const nextConfig: NextConfig = {
       // the regex also catches longer Base64 prefixes of the same slug.
       {
         source: "/blog/:slug(aXMtdHV0b3.*)",
+        destination: GUIDE,
+        permanent: true,
+      },
+      {
+        source: "/blog/is-tutoring-the-right-fit",
         destination: GUIDE,
         permanent: true,
       },

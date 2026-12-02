@@ -194,7 +194,7 @@ Hi [Name if public, else Hi,],
 
 I'm Jacques from ZPD Learning. I enjoyed [the specific piece or resource on the page] — [one short, concrete reason].
 
-This is a free Australian parent page on whether tutoring is the right fit. If you wanted another resource on that list, you're welcome to add it.
+This is a free Australian parent page on how to choose a tutor. If you wanted another resource on that list, you're welcome to add it.
 
 https://zpdlearning.com/blog/is-tutoring-the-right-fit
 

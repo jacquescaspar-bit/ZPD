@@ -82,7 +82,7 @@ Operator drafts this **holding** reply immediately. The actual article is writte
 ```
 Hi [Name],
 
-Thanks — I’ll send a short piece (~400 words) you can run or cut. Title: “Is tutoring actually the right fit?” Link-out to the free guide, no enrol pitch.
+Thanks — I’ll send a short piece (~400 words) you can run or cut. Title: “How to choose a tutor” Link-out to the free guide, no enrol pitch.
 
 I’ll have it to you shortly.
 
@@ -138,7 +138,7 @@ Hi [Name],
 
 Fair question. ZPD Learning is classroom teachers who still work in schools — term plans, not homework rescue. I’m not asking you to sell it.
 
-The page is a free parent guide on whether tutoring is actually the right fit:
+The page is a free parent guide on how to choose a tutor:
 
 https://zpdlearning.com/blog/is-tutoring-the-right-fit
 
@@ -238,7 +238,7 @@ Hi [Name],
 
 Best if it comes from you. Here’s the line and the link — you send it to members if you want:
 
-Is tutoring actually the right fit? A short free read for parents: https://zpdlearning.com/blog/is-tutoring-the-right-fit
+How to choose a tutor. A short free read for parents: https://zpdlearning.com/blog/is-tutoring-the-right-fit
 
 Jacques
 ```

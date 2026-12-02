@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-const GUIDE_PATH = "/blog/is-tutoring-the-right-fit";
+const GUIDE_PATH = "/blog/how-to-choose-a-tutor";
 
 /** Wave or audience codes: w11, w12, w11-school, w11-clinic, w11-pc. */
 const CODE_PATTERN = /^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$/;

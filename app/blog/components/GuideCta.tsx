@@ -43,7 +43,7 @@ const GuideCta = ({ showGuideOffer = false }: { showGuideOffer?: boolean }) => {
           name,
           email,
           message:
-            "Guide request: please email me the PDF of 'Is tutoring actually the right fit?'",
+            "Guide request: please email me the PDF of 'How to choose a tutor'",
         }),
       });
       if (!res.ok) {

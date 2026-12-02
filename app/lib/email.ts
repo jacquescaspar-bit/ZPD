@@ -253,7 +253,7 @@ const sendAbandonedEnrollmentEmail = (
     <p style="text-align: center; margin: 24px 0;">
       <a href="${resumeUrl}" style="background: #2563EB; color: white; padding: 12px 24px; border-radius: 999px; text-decoration: none; font-weight: 600;">Continue enrolment</a>
     </p>
-    <p>Or read our <a href="${SITE_URL}/blog/is-tutoring-the-right-fit">parent guide on tutoring fit</a> if you'd like more context first.</p>
+    <p>Or read our <a href="${SITE_URL}/blog/how-to-choose-a-tutor">How to choose a tutor</a> if you'd like more context first.</p>
   `);
 
   return sendEmail({ to: email, subject, html });

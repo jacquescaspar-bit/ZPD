@@ -66,8 +66,8 @@ const blogLinks = [
     label: "Teachers still in classrooms",
   },
   {
-    href: "/blog/is-tutoring-the-right-fit",
-    label: "Is tutoring the right fit?",
+    href: "/blog/how-to-choose-a-tutor",
+    label: "How to choose a tutor",
   },
 ];
 

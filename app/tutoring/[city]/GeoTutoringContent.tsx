@@ -116,7 +116,7 @@ const GeoTutoringContent = ({ citySlug }: GeoTutoringContentProps) => {
               {" · "}
               <Link
                 className="text-blue-600 hover:underline"
-                href="/blog/is-tutoring-the-right-fit"
+                href="/blog/how-to-choose-a-tutor"
               >
                 Parent&apos;s guide to ZPD
               </Link>
