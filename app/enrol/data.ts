@@ -16,7 +16,7 @@ export const planDescriptions: Record<
     blurb: "One-time • Diagnostic Discovery Session • Customised ZPD Plan",
     highlights: [
       "One-time offer",
-      "Diagnostic discovery & term plan",
+      "Discovery Session & term plan",
       "Amount paid credited to Essential or Intensive within 30 days",
     ],
   },
