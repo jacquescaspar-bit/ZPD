@@ -388,3 +388,29 @@ html {
     background: #fff !important;
   }
 }
+
+/* Hero CTA: keep the Discovery Session button on one line */
+#cta-button.hero-cta {
+  white-space: nowrap;
+  height: auto;
+  min-height: 48px;
+  padding: 14px 24px;
+  font-size: clamp(15px, 4.2vw, 18px);
+}
+
+@media (max-width: 380px) {
+  #cta-button.hero-cta {
+    padding: 14px 16px;
+  }
+}
+
+/* Hero subheading: one line on desktop; wrap at the comma below ~640px */
+.hero-subhead-clause {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .hero-subhead-clause {
+    display: block;
+  }
+}

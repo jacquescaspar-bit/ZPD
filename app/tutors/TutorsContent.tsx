@@ -276,7 +276,7 @@ const TutorsContent = () => {
                 className="inline-flex items-center justify-center rounded-full bg-[var(--primary)] hover:bg-[var(--primary-dark)] px-8 py-4 text-lg font-medium tracking-wide text-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] focus-visible:ring-offset-2"
                 href="/enrol?plan=trial"
               >
-                Start with a Diagnostic
+                Start with a Discovery Session
               </Link>
               <p className="mt-6 text-sm text-gray-500 dark:text-gray-400">
                 Classroom teacher interested in tutoring with us?{" "}

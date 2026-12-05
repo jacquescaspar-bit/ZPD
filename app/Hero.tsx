@@ -2,11 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import { Button, Container } from "@/components/ui";
-import {
-  formatAudWholeDollars,
-  LOWEST_TERM_PLAN_PRICE,
-  PRICING,
-} from "@/lib/constants";
+import { formatAudWholeDollars, PRICING } from "@/lib/constants";
 import { SECTION_BAND_HERO } from "@/lib/sectionBands";
 
 const Hero = () => {
@@ -59,16 +55,20 @@ const Hero = () => {
 
           <div className="mb-6 text-center text-4xl font-light text-[var(--gray-700)] dark:text-[var(--gray-300)] sm:text-5xl md:text-6xl">
             <span className="tracking-wide">
-              <span className="text-black dark:text-white">Personalised </span>
+              <span className="text-black dark:text-white">
+                SI-Personalised{" "}
+              </span>
               <span className="font-[400] text-[var(--primary)]">Tutoring</span>
             </span>
           </div>
 
-          <p className="mb-8 max-w-xl px-4 text-base text-gray-600 dark:text-gray-400 sm:text-lg">
-            Classroom-active tutors · Start with a{" "}
-            {formatAudWholeDollars(PRICING.trial.price / 100)} Diagnostic ·
-            Term-based plans from{" "}
-            {formatAudWholeDollars(LOWEST_TERM_PLAN_PRICE)}
+          <p className="hero-subhead mb-8 max-w-xl px-4 text-base text-gray-600 dark:text-gray-400 sm:text-lg">
+            <span className="hero-subhead-clause">
+              Classroom-active teachers,
+            </span>{" "}
+            <span className="hero-subhead-clause">
+              backed by Super Intelligence.
+            </span>
           </p>
 
           <div
@@ -76,14 +76,14 @@ const Hero = () => {
           >
             <Button
               ref={ctaRef}
-              className="rounded-full px-6 py-4 tracking-wide shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl sm:px-10 sm:py-5"
+              className="hero-cta rounded-full tracking-wide shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl"
               id="cta-button"
               size="lg"
               variant="gradient"
               onClick={() => (window.location.href = "/enrol?plan=trial")}
             >
               Book a {formatAudWholeDollars(PRICING.trial.price / 100)}{" "}
-              Diagnostic
+              Discovery Session
             </Button>
           </div>
         </div>

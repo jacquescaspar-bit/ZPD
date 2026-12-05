@@ -28,7 +28,9 @@ const PlanCard: React.FC<PlanCardProps> = ({
 }) => {
   const priceNumber = parseInt(price.replace("$", "").replace(",", ""));
   const pricePerSession =
-    sessions > 0 ? `($${Math.round(priceNumber / sessions)} / session)` : "";
+    planId !== "trial" && sessions > 0
+      ? `($${Math.round(priceNumber / sessions)} / session)`
+      : "";
 
   const isCompactMobile =
     variant === "mobile" && isSelected && showPaymentDetails;
@@ -98,11 +100,13 @@ const PlanCard: React.FC<PlanCardProps> = ({
         >
           {sessions === 1 ? "1 session" : `${sessions} sessions / term`}
         </p>
-        <p
-          className={`text-gray-600 dark:text-gray-400 transition-opacity duration-300 ${isSelected && showPaymentDetails ? "opacity-50" : ""}`}
-        >
-          {pricePerSession}
-        </p>
+        {pricePerSession ? (
+          <p
+            className={`text-gray-600 dark:text-gray-400 transition-opacity duration-300 ${isSelected && showPaymentDetails ? "opacity-50" : ""}`}
+          >
+            {pricePerSession}
+          </p>
+        ) : null}
       </div>
       <ul className="space-y-2 mb-6 flex-grow min-h-[6rem]">
         {highlights.map((highlight, index) => (

@@ -22,11 +22,11 @@ const items = [
     id: "planned-before-sessions",
     title: "We plan before we tutor",
     teaser:
-      "Before the first session, we gather parent insights, school and teacher context, and build a tailored learning sequence — not improvised week to week.",
+      "Before the first session, we gather parent insights, school and teacher context, and build a tailored learning sequence with Super Intelligence (SI), not improvised week to week.",
     detail: [
-      "Our diagnostic discovery and insights intake capture your child's goals, challenges, and learning style. We elicit input from schools and teachers where possible, so plans reflect what's actually happening in the classroom.",
-      "Learning sequences are built before tutoring begins and reviewed regularly throughout the term.",
-      "We use AI to organise intake data and refine sequences after each session — informed by student work, parent feedback, and tutor notes. Technology supports the plan; your tutor delivers the learning. Tutors remain responsible for instruction, judgement, and the relationship with your child. No shortcuts around understanding or effort.",
+      "Our Discovery Session and insights intake capture your child's goals, challenges, and learning style. We elicit input from schools and teachers where possible, so plans reflect what's actually happening in the classroom.",
+      "Learning sequences are drafted by your tutor using SI before tutoring begins and reviewed regularly throughout the term.",
+      "Your tutor uses SI to organise intake data and refine sequences after each session, informed by student work, parent feedback, and tutor notes. SI supports the plan; your tutor delivers the learning. Tutors remain responsible for instruction, judgement, and the relationship with your child. No shortcuts around understanding or effort.",
     ],
     iconPath:
       "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4",

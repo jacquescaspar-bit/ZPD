@@ -17,7 +17,7 @@ export const planDescriptions: Record<
     highlights: [
       "One-time offer",
       "Diagnostic discovery & term plan",
-      "$110 credited to Essential or Intensive within 30 days",
+      "Amount paid credited to Essential or Intensive within 30 days",
     ],
   },
   online: {

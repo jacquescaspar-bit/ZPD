@@ -82,7 +82,7 @@ const GuideCta = ({ showGuideOffer = false }: { showGuideOffer?: boolean }) => {
           className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-[var(--gradient-start)] to-[var(--gradient-end)] px-6 py-2.5 font-medium text-white shadow hover:scale-105 transition-transform"
           href={showGuideOffer ? offerHref : "/enrol?plan=trial"}
         >
-          Book a Diagnostic
+          Book a Discovery Session
         </Link>
         <Link
           className="inline-flex items-center justify-center rounded-full border border-gray-300 dark:border-gray-600 px-6 py-2.5 font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"

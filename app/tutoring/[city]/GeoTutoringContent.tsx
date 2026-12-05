@@ -107,7 +107,7 @@ const GeoTutoringContent = ({ citySlug }: GeoTutoringContentProps) => {
               className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-[var(--gradient-start)] to-[var(--gradient-end)] px-8 py-4 text-lg font-medium text-white shadow-lg hover:scale-105 transition-transform"
               href="/enrol?plan=trial"
             >
-              Book a Diagnostic
+              Book a Discovery Session
             </Link>
             <p className="mt-4 text-sm text-gray-500">
               <Link className="text-blue-600 hover:underline" href="/tutors">
